@@ -1,0 +1,8 @@
+def on_san(a):
+    total = 0
+    for x in a:
+        if x>0:
+            total += x
+    return total
+
+print(on_san([1, -2, 3, 4, -5])) 
